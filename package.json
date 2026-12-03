@@ -10,5 +10,8 @@
     }
   },
   "packageManager": "pnpm@12.26.0",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
 }
